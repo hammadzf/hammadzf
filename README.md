@@ -8,17 +8,16 @@ My name is Hammad and I am passionate about
 
 🔭 I’m currently working on
 
-- 🚉 platforms and services for cloud-native telecom networks
-- ☁️ Telco Cloud architecture, orchestration and management
-- 🚀 CRDs and controllers for running telco/AI workloads on Kubernetes
+- ☁️ STACKIT Cloud's managed Kubernetes offering (SKE)
+- 🚀 Enhancing the core engine of SKE ([Gardener](https://gardener.cloud/)) with new features and use cases
 
 🌱 I’m currently learning
 
-- 🏃 advanced Go concepts for building custom K8s controllers
+- 🏃 advanced Go concepts for building custom K8s controllers that run production-grade managed K8s
 
 👯 I’m looking to collaborate on
 
-- 🥊 tackling scalability, performance and obeservability challenges for Telco/AI servings on Kubernetes
+- 🥊 tackling scalability, performance and obeservability challenges for managed K8s when serving different use cases, e.g., AI serving
 - 🤝 opensource projects in the cloud-native ecosystem
 
 ### Projects
@@ -46,7 +45,7 @@ Here are some of the projects that I have built or contributed to over the years
 - Full-stack web application providing emulation of standard VNF LCM operations
 - Technology Stack: Python, Flask, MongoDB, Docker, REST, Swagger UI
 
-#### Opensource contributions 🙌
+#### Opensource involvement 🙌
 🐟 [Redfish Interface API Emulator](https://github.com/DMTF/Redfish-Interface-Emulator)
 - Contributed to the emulation of /Systems endpoint of Redfish API
 - Technology Stack: Python, HTTP, REST
